@@ -1,0 +1,299 @@
+{
+  // Misc
+  "telemetry.telemetryLevel": "off",
+  "search.smartCase": true,
+  "scm.defaultViewMode": "tree",
+  "search.exclude": {
+    "**/.next": true,
+    "**/.turbo": true,
+    "**/.cache": true
+  },
+
+  // Explorer
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.compactFolders": false,
+  "explorer.confirmPasteNative": false,
+
+  // Terminal
+  "terminal.integrated.env.osx": {},
+  "terminal.integrated.fontFamily": "'JetBrains Mono', MesloLGS NF",
+  "terminal.integrated.smoothScrolling": true,
+
+  // Workbench
+  "workbench.activityBar.orientation": "horizontal",
+  "workbench.sideBar.location": "right",
+  "workbench.activityBar.location": "top",
+  "workbench.list.smoothScrolling": true,
+  "workbench.list.multiSelectModifier": "alt",
+  "workbench.tips.enabled": false,
+  "workbench.tree.indent": 15,
+  "workbench.tree.renderIndentGuides": "none",
+  "workbench.settings.editor": "json",
+  "workbench.colorTheme": "rajzik-dark",
+  "workbench.iconTheme": "symbols",
+
+  // Symbols
+  "symbols.hidesExplorerArrows": true,
+
+  // Window
+  "window.title": "${dirty}${activeEditorMedium}${separator}${rootName}${separator}${appName}",
+  "window.titleBarStyle": "custom",
+  "window.commandCenter": true,
+
+  // Typelens
+  "typelens.unusedcolor": "currentColor",
+
+  // Editor
+  "editor.fontLigatures": true,
+  "editor.smoothScrolling": true,
+  "editor.fontFamily": "'JetBrains Mono', Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontWeight": "400",
+  "editor.tabSize": 2,
+  "editor.renderLineHighlight": "all",
+  "editor.dragAndDrop": true,
+  "editor.copyWithSyntaxHighlighting": false,
+  "editor.minimap.enabled": false,
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.size": "proportional",
+  "editor.inlineSuggest.enabled": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.tabCompletion": "on",
+  "editor.foldingImportsByDefault": false,
+  "editor.quickSuggestionsDelay": 10,
+  // "editor.padding.top": 100,
+  "editor.linkedEditing": true,
+  "editor.semanticTokenColorCustomizations": {
+    "enabled": true
+  },
+  "editor.semanticHighlighting.enabled": true,
+  "editor.formatOnSaveMode": "modificationsIfAvailable",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.cursorBlinking": "solid",
+  "editor.acceptSuggestionOnEnter": "smart",
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "editor.accessibilitySupport": "off",
+  "editor.snippetSuggestions": "inline",
+  "editor.find.cursorMoveOnType": false,
+
+  // JSON
+  "json.schemaDownload.enable": true,
+  "json.schemaDownload.trustedDomains": {
+    "https://developer.microsoft.com/json-schemas/": true,
+    "https://json-schema.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://raw.githubusercontent.com/": true,
+    "https://raw.githubusercontent.com/devcontainers/spec/": true,
+    "https://raw.githubusercontent.com/microsoft/vscode/": true,
+    "https://schemastore.azurewebsites.net/": true,
+    "https://turbo.build": true,
+    "https://turborepo.com": true,
+    "https://turborepo.dev": true,
+    "https://unpkg.com": true,
+    "https://www.schemastore.org/": true
+  },
+
+  // Extensions
+  "extensions.autoUpdate": false,
+
+  // Files
+  "files.trimTrailingWhitespace": true,
+  "files.autoSave": "onFocusChange",
+  "files.autoSaveDelay": 5000,
+  "files.hotExit": "onExitAndWindowClose",
+  "files.autoSaveWorkspaceFilesOnly": true,
+  "files.autoSaveWhenNoErrors": true,
+
+  // Error lens
+  "errorLens.excludeByMessage": [
+    "missing semicolon", // string match(includes), case-insensitive
+    "unknown word"
+  ],
+
+  // Javascript/Typescript
+  "js/ts.inlayHints.functionLikeReturnTypes.enabled": true,
+  "js/ts.inlayHints.parameterNames.enabled": "all",
+  "js/ts.inlayHints.parameterNames.suppressWhenArgumentMatchesName": true,
+  "js/ts.inlayHints.parameterTypes.enabled": true,
+
+  // Customization
+  "[json][jsonc][jsonl]": {
+    "editor.formatOnSaveMode": "modificationsIfAvailable",
+    "editor.codeActionsOnSave": {
+      "source.formatDocument": "explicit"
+    }
+  },
+
+  "[typescriptreact][typescript][javascript][javascriptreact]": {
+    "editor.formatOnSave": true,
+    "editor.formatOnSaveMode": "modificationsIfAvailable",
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit"
+    }
+  },
+
+  "[handlebars]": {
+    "editor.formatOnSave": false,
+    "editor.formatOnPaste": false,
+    "editor.formatOnType": false,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.prettier": "never",
+      "source.formatDocument": "never",
+      "source.formatModified": "never",
+      "source.fixAll": "never"
+    }
+  },
+
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+
+  "files.associations": {
+    "flake.lock": "json",
+    "*.css": "tailwindcss",
+    ".env*": "dotenv",
+    "turbo.json": "jsonc"
+  },
+
+  // Git
+  "git.autoStash": true,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "git.rebaseWhenSync": true,
+  "git.mergeEditor": true,
+  "git.autofetch": "all",
+  "git.countBadge": "all",
+  "git.branchProtection": ["main", "master"],
+  "git.allowNoVerifyCommit": true,
+  "git.openRepositoryInParentFolders": "never",
+  "git.replaceTagsWhenPull": true,
+
+  // gitlens
+  "gitlens.plusFeatures.enabled": false,
+  "gitlens.rebaseEditor.openOnPausedRebase": false,
+
+  // Template string converter
+  "template-string-converter.autoRemoveTemplateString": true,
+
+  // Emmet
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescriptreact": "typescriptreact"
+  },
+  "emmet.syntaxProfiles": {
+    "javascript": "jsx",
+    "typescriptreact": "jsx"
+  },
+
+  // Dotenv
+  "dotenv.enableAutocloaking": false,
+
+  // Eslint
+  "eslint.workingDirectories": [{ "mode": "auto" }],
+  "eslint.codeActionsOnSave.mode": "problems",
+
+  // Codemetrics
+  "codemetrics.basics.ComplexityLevelExtremeDescription": "😭️ nope I have enough",
+  "codemetrics.basics.ComplexityLevelHighDescription": "😂️ oh c'mon",
+  "codemetrics.basics.ComplexityLevelLowDescription": "👍️ you can do better",
+  "codemetrics.basics.ComplexityLevelNormalDescription": "😉️ noice",
+  "codemetrics.basics.ComplexityTemplate": "Complexity is {0} {1}",
+
+  // cSpell
+  "cSpell.language": "en,cs",
+
+  // Better comments
+  "better-comments.tags": [
+    {
+      "tag": "!",
+      "color": "#FF2D00",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "?",
+      "color": "#3498DB",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "//",
+      "color": "#474747",
+      "strikethrough": true,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "todo",
+      "color": "#FF8C00",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "fixme",
+      "color": "#FF2D00",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "*",
+      "color": "#98C379",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    }
+  ],
+
+  // Gitlens
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+
+  // Project manager
+  "projectManager.git.baseFolders": ["~/git"],
+
+  // HTTP
+  "http.experimental.systemCertificatesV2": true,
+
+  // Cursor
+  "cursor.cpp.enablePartialAccepts": true,
+
+  // Diff editor
+  "diffEditor.ignoreTrimWhitespace": false,
+
+  // Ruby
+  "rubyLsp.rubyVersionManager": {
+    "identifier": "rbenv"
+  },
+
+  // Docker
+  "docker.extension.enableComposeLanguageServer": false
+}

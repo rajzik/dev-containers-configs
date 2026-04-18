@@ -1,0 +1,78 @@
+[
+  // General
+  "aaron-bond.better-comments",
+  "codezombiech.gitignore",
+  "streetsidesoftware.code-spell-checker",
+  "streetsidesoftware.code-spell-checker-czech",
+  "tyriar.luna-paint",
+  "usernamehw.errorlens",
+  "dotenv.dotenv-vscode",
+  "docker.docker",
+  "editorconfig.editorconfig",
+  "ibm.output-colorizer",
+  "kisstkondoros.vscode-codemetrics",
+  "linhmtran168.mac-ca-vscode",
+  "marclipovsky.string-manipulation",
+  "ms-azuretools.vscode-containers",
+  "ms-azuretools.vscode-docker",
+  "ms-vscode-remote.remote-containers",
+  "ms-vscode-remote.remote-ssh",
+  "ms-vscode-remote.remote-ssh-edit",
+  "ms-vscode-remote.remote-wsl",
+  "ms-vscode-remote.vscode-remote-extensionpack",
+  "ms-vscode.azure-repos",
+  "ms-vscode.live-server",
+  "ms-vscode.makefile-tools",
+  "ms-vscode.remote-explorer",
+  "ms-vscode.remote-repositories",
+  "ms-vscode.remote-server",
+  "ms-vscode.test-adapter-converter",
+  "ms-vsliveshare.vsliveshare",
+  "pflannery.vscode-versionlens",
+  "redhat.vscode-yaml",
+  "alefragnani.project-manager",
+  "github.vscode-github-actions",
+
+  // Markdown
+  "darkriszty.markdown-table-prettify",
+  "telesoho.vscode-markdown-paste-image",
+  "yzane.markdown-pdf",
+  "goessner.mdmath",
+
+  // Git
+  "GitHub.remotehub",
+  "coderabbit.coderabbit-vscode",
+  "gitlab.gitlab-workflow",
+  "github.vscode-pull-request-github",
+  "eamodio.gitlens",
+
+  // Themes
+  "miguelsolorio.symbols",
+
+  // Frontend
+  "bradlc.vscode-tailwindcss",
+  "dbaeumer.vscode-eslint",
+  "eliostruyf.vscode-typescript-exportallmodules",
+  "meganrogge.template-string-converter",
+  "msjsdiag.vscode-react-native",
+  "quicktype.quicktype",
+  "wallabyjs.quokka-vscode",
+  "wix.vscode-import-cost",
+  "yoavbls.pretty-ts-errors",
+  "typescriptteam.native-preview",
+  "astro-build.astro-vscode",
+  "effectful-tech.effect-vscode",
+  "expo.vscode-expo-tools",
+  "oxc.oxc-vscode",
+  "orta.vscode-twoslash-queries",
+  "kisstkondoros.typelens",
+  "effectful-tech.effect-vscode",
+
+  // C#
+  "ms-dotnettools.vscode-dotnet-runtime",
+  "ms-dotnettools.csharp",
+
+  // Nix
+  "bbenoist.nix",
+  "jnoortheen.nix-ide"
+]
