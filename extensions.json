@@ -1,17 +1,18 @@
 [
   // General
   "aaron-bond.better-comments",
+  "alefragnani.project-manager",
   "codezombiech.gitignore",
-  "streetsidesoftware.code-spell-checker",
-  "streetsidesoftware.code-spell-checker-czech",
-  "tyriar.luna-paint",
-  "usernamehw.errorlens",
+  "darkriszty.markdown-table-prettify",
   "dotenv.dotenv-vscode",
   "docker.docker",
   "editorconfig.editorconfig",
+  "felipecaputo.git-project-manager",
+  "github.remotehub",
+  "github.vscode-github-actions",
+  "github.vscode-pull-request-github",
+  "gitlab.gitlab-workflow",
   "ibm.output-colorizer",
-  "kisstkondoros.vscode-codemetrics",
-  "linhmtran168.mac-ca-vscode",
   "marclipovsky.string-manipulation",
   "ms-azuretools.vscode-containers",
   "ms-azuretools.vscode-docker",
@@ -26,12 +27,17 @@
   "ms-vscode.remote-explorer",
   "ms-vscode.remote-repositories",
   "ms-vscode.remote-server",
-  "ms-vscode.test-adapter-converter",
   "ms-vsliveshare.vsliveshare",
   "pflannery.vscode-versionlens",
-  "redhat.vscode-yaml",
-  "alefragnani.project-manager",
-  "github.vscode-github-actions",
+  "pomber.git-file-history",
+  "quicktype.quicktype",
+  "streetsidesoftware.code-spell-checker",
+  "streetsidesoftware.code-spell-checker-czech",
+  "streetsidesoftware.code-spell-checker-german",
+  "usernamehw.errorlens",
+  "tyriar.luna-paint",
+  "coderabbit.coderabbit-vscode",
+  "eamodio.gitlens",
 
   // Markdown
   "darkriszty.markdown-table-prettify",
@@ -39,40 +45,38 @@
   "yzane.markdown-pdf",
   "goessner.mdmath",
 
-  // Git
-  "GitHub.remotehub",
-  "coderabbit.coderabbit-vscode",
-  "gitlab.gitlab-workflow",
-  "github.vscode-pull-request-github",
-  "eamodio.gitlens",
-
-  // Themes
-  "miguelsolorio.symbols",
+  // C#
+  "ms-dotnettools.csharp",
+  "ms-dotnettools.vscode-dotnet-runtime",
 
   // Frontend
   "bradlc.vscode-tailwindcss",
   "dbaeumer.vscode-eslint",
   "eliostruyf.vscode-typescript-exportallmodules",
+  "astro-build.astro-vscode",
+  "esbenp.prettier-vscode",
+  "expo.vscode-expo-tools",
   "meganrogge.template-string-converter",
   "msjsdiag.vscode-react-native",
-  "quicktype.quicktype",
+  "orta.vscode-twoslash-queries",
   "wallabyjs.quokka-vscode",
-  "wix.vscode-import-cost",
   "yoavbls.pretty-ts-errors",
   "typescriptteam.native-preview",
-  "astro-build.astro-vscode",
-  "effectful-tech.effect-vscode",
-  "expo.vscode-expo-tools",
   "oxc.oxc-vscode",
-  "orta.vscode-twoslash-queries",
-  "kisstkondoros.typelens",
+  "vitest.explorer",
   "effectful-tech.effect-vscode",
-
-  // C#
-  "ms-dotnettools.vscode-dotnet-runtime",
-  "ms-dotnettools.csharp",
 
   // Nix
   "bbenoist.nix",
-  "jnoortheen.nix-ide"
+  "jnoortheen.nix-ide",
+
+  // Languages
+  "redhat.vscode-yaml",
+  "shopify.ruby-lsp",
+  "sonarsource.sonarlint-vscode",
+  "sorbet.sorbet-vscode-extension",
+
+  // Themes
+  "rajzik.rajzik-theme",
+  "miguelsolorio.symbols"
 ]

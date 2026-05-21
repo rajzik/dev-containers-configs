@@ -19,6 +19,7 @@
   "terminal.integrated.env.osx": {},
   "terminal.integrated.fontFamily": "'JetBrains Mono', MesloLGS NF",
   "terminal.integrated.smoothScrolling": true,
+  "terminal.integrated.scrollback": 7000,
 
   // Workbench
   "workbench.activityBar.orientation": "horizontal",
@@ -30,8 +31,10 @@
   "workbench.tree.indent": 15,
   "workbench.tree.renderIndentGuides": "none",
   "workbench.settings.editor": "json",
-  "workbench.colorTheme": "rajzik-dark",
   "workbench.iconTheme": "symbols",
+
+  // Chat
+  "chat.disableAIFeatures": true,
 
   // Symbols
   "symbols.hidesExplorerArrows": true,
@@ -40,9 +43,6 @@
   "window.title": "${dirty}${activeEditorMedium}${separator}${rootName}${separator}${appName}",
   "window.titleBarStyle": "custom",
   "window.commandCenter": true,
-
-  // Typelens
-  "typelens.unusedcolor": "currentColor",
 
   // Editor
   "editor.fontLigatures": true,
@@ -82,6 +82,7 @@
   "json.schemaDownload.enable": true,
   "json.schemaDownload.trustedDomains": {
     "https://developer.microsoft.com/json-schemas/": true,
+    "https://docs.renovatebot.com": true,
     "https://json-schema.org/": true,
     "https://json.schemastore.org/": true,
     "https://raw.githubusercontent.com/": true,
@@ -113,10 +114,32 @@
   ],
 
   // Javascript/Typescript
+
+  // Cursor specific
+  // "typescript.inlayHints.functionLikeReturnTypes.enabled": true,
+  // "typescript.inlayHints.parameterNames.enabled": "all",
+  // "typescript.inlayHints.parameterNames.suppressWhenArgumentMatchesName": true,
+  // "typescript.inlayHints.parameterTypes.enabled": true,
+  // "typescript.referencesCodeLens.enabled": true,
+  // "typescript.implementationsCodeLens.enabled": true,
+  // "typescript.implementationsCodeLens.showOnInterfaceMethods": true,
+  // "typescript.referencesCodeLens.showOnAllFunctions": true,
+  // "typescript.inlayHints.enumMemberValues.enabled": true,
+  // "typescript.inlayHints.propertyDeclarationTypes.enabled": true,
+  // "typescript.inlayHints.variableTypes.enabled": true,
+
   "js/ts.inlayHints.functionLikeReturnTypes.enabled": true,
   "js/ts.inlayHints.parameterNames.enabled": "all",
   "js/ts.inlayHints.parameterNames.suppressWhenArgumentMatchesName": true,
   "js/ts.inlayHints.parameterTypes.enabled": true,
+  "js/ts.referencesCodeLens.enabled": true,
+  "js/ts.implementationsCodeLens.enabled": true,
+  "js/ts.implementationsCodeLens.showOnInterfaceMethods": true,
+  "js/ts.referencesCodeLens.showOnAllFunctions": true,
+  "js/ts.implementationsCodeLens.showOnAllClassMethods": true,
+  "js/ts.inlayHints.enumMemberValues.enabled": true,
+  "js/ts.inlayHints.propertyDeclarationTypes.enabled": true,
+  "js/ts.inlayHints.variableTypes.enabled": true,
 
   // Customization
   "[json][jsonc][jsonl]": {
@@ -127,10 +150,11 @@
   },
 
   "[typescriptreact][typescript][javascript][javascriptreact]": {
-    "editor.formatOnSave": true,
+    // "editor.formatOnSave": true,
     "editor.formatOnSaveMode": "modificationsIfAvailable",
     "editor.codeActionsOnSave": {
-      "source.fixAll": "explicit"
+      "source.fixAll.prettier": "explicit",
+      "source.fixAll.eslint": "explicit"
     }
   },
 
@@ -180,6 +204,7 @@
   "git.allowNoVerifyCommit": true,
   "git.openRepositoryInParentFolders": "never",
   "git.replaceTagsWhenPull": true,
+  "git.addAICoAuthor": "off",
 
   // gitlens
   "gitlens.plusFeatures.enabled": false,
@@ -204,13 +229,6 @@
   // Eslint
   "eslint.workingDirectories": [{ "mode": "auto" }],
   "eslint.codeActionsOnSave.mode": "problems",
-
-  // Codemetrics
-  "codemetrics.basics.ComplexityLevelExtremeDescription": "😭️ nope I have enough",
-  "codemetrics.basics.ComplexityLevelHighDescription": "😂️ oh c'mon",
-  "codemetrics.basics.ComplexityLevelLowDescription": "👍️ you can do better",
-  "codemetrics.basics.ComplexityLevelNormalDescription": "😉️ noice",
-  "codemetrics.basics.ComplexityTemplate": "Complexity is {0} {1}",
 
   // cSpell
   "cSpell.language": "en,cs",
@@ -278,7 +296,7 @@
   "gitlens.ai.vscode.model": "copilot:gpt-4.1",
 
   // Project manager
-  "projectManager.git.baseFolders": ["~/git"],
+  "gitProjectManager.baseProjectsFolders": ["~/git"],
 
   // HTTP
   "http.experimental.systemCertificatesV2": true,
@@ -287,7 +305,7 @@
   "cursor.cpp.enablePartialAccepts": true,
 
   // Diff editor
-  "diffEditor.ignoreTrimWhitespace": false,
+  "diffEditor.ignoreTrimWhitespace": true,
 
   // Ruby
   "rubyLsp.rubyVersionManager": {
@@ -295,5 +313,27 @@
   },
 
   // Docker
-  "docker.extension.enableComposeLanguageServer": false
+  "docker.extension.enableComposeLanguageServer": false,
+  "editor.tokenColorCustomizations": {
+    "textMateRules": []
+  },
+  "workbench.colorCustomizations": {},
+  "workbench.colorTheme": "rajzik-dark",
+  "cSpell.userWords": [
+    "Diese",
+    "Entwicklungs",
+    "Folgenden",
+    "Forschungs",
+    "gekennzeichnet",
+    "geschützt",
+    "Großprojektberatung",
+    "liegt",
+    "näher",
+    "nicht",
+    "soweit",
+    "Urheberrecht",
+    "urheberrechtlich",
+    "Urheberrechtshinweis"
+  ],
+  "window.autoDetectColorScheme": false
 }
